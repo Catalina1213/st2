@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Album Foto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Album Foto</h1>
+    </header>
+
+    <section class="gallery">
+        <!-- AICI ADAUGI FOTOGRAFIILE -->
+            <div class="img-box"><img src="imagini/poza1.jpg" alt=""></div>
+            <div class="img-box"><img src="imagini/poza 2.jpg" alt=""></div>
+            <div class="img-box"><img src="imagini/poza 3.jpg" alt=""></div>
+            <div class="img-box"><img src="imagini/poza 4.jpg" alt=""></div>
+            <div class="img-box"><img src="imagini/poza 5.jpg" alt=""></div>
+            <div class="img-box"><img src="imagini/poza 6.jpg" alt=""></div>
+            <div class="img-box"><img src="imagini/poza 7.jpg" alt=""></div>
+            <div class="img-box"><img src="imagini/poza 8.jpg" alt=""></div>
+            <div class="img-box"><img src="imagini/poza 9.jpg" alt=""></div>
+            <div class="img-box"><img src="imagini/poza 10.jpg" alt=""></div>  
+            <div class="img-box"><img src="imagini/poza 11.jpg" alt=""></div>
+            <div class="img-box"><img src="imagini/poza 12.jpg" alt=""></div>
+  </section>
+
+    <div id="lightbox" class="lightbox" onclick="closeImage()">
+        <img id="lightbox-img">
+    </div>
+    
+    <script>
+    function openImage(src) {
+        document.getElementById("lightbox-img").src = src;
+        document.getElementById("lightbox").style.display = "flex";
+    }
+    
+    function closeImage() {
+        document.getElementById("lightbox").style.display = "none";
+    }
+    </script>
+    
+</body>
+</html>
